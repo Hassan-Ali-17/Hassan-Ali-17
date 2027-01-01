@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280"
+     role="img" aria-labelledby="hdrt" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="hdrt">Hassan Ali Shah - glitch header</title>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#000000"/>
+      <stop offset="50%"  stop-color="#0a0010"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="edgeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#ff1e1e"/>
+      <stop offset="50%"  stop-color="#000000"/>
+      <stop offset="100%" stop-color="#00eaff"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="50%" cy="48%" r="62%">
+      <stop offset="0%"   stop-color="#ff1e1e" stop-opacity=".10"/>
+      <stop offset="100%" stop-color="#ff1e1e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- compact spider mark, currentColor so each layer can recolour it -->
+    <g id="spdr">
+      <g id="legR" fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M216,170 L277,108" stroke-width="11"/>
+        <path d="M277,108 L331,133" stroke-width="8"/>
+        <path d="M331,133 L359,184" stroke-width="5"/>
+        <path d="M221,180 L292,148" stroke-width="11"/>
+        <path d="M292,148 L345,186" stroke-width="8"/>
+        <path d="M345,186 L367,240" stroke-width="5"/>
+        <path d="M221,192 L290,199" stroke-width="11"/>
+        <path d="M290,199 L335,245" stroke-width="8"/>
+        <path d="M335,245 L345,302" stroke-width="5"/>
+        <path d="M214,202 L271,240" stroke-width="11"/>
+        <path d="M271,240 L301,295" stroke-width="8"/>
+        <path d="M301,295 L296,353" stroke-width="5"/>
+        <path d="M209,166 L223,146" stroke-width="7"/>
+      </g>
+      <use href="#legR" transform="translate(400,0) scale(-1,1)"/>
+      <g fill="currentColor">
+        <path d="M200,196 C228,196 243,221 243,250 C243,286 224,312 200,312
+                 C176,312 157,286 157,250 C157,221 172,196 200,196 Z"/>
+        <rect x="193" y="190" width="14" height="14" rx="5"/>
+        <ellipse cx="200" cy="176" rx="27" ry="23"/>
+        <path d="M188,158 L183,140 L191,153 Z"/>
+        <path d="M212,158 L217,140 L209,153 Z"/>
+      </g>
+      <path d="M200,218 L213,246 L200,262 L187,246 Z" fill="#05050a"/>
+    </g>
+
+    <!-- everything that glitches, in one recolourable group -->
+    <g id="wm" fill="currentColor">
+      <use href="#spdr" transform="translate(112,138) scale(0.38) translate(-200,-230)"/>
+      <use href="#spdr" transform="translate(1088,138) scale(0.38) translate(-200,-230)"/>
+      <text x="600" y="132" text-anchor="middle"
+            font-family="'Courier New',ui-monospace,monospace" font-weight="bold"
+            font-size="58" letter-spacing="2">HASSAN ALI SHAH</text>
+      <text x="600" y="180" text-anchor="middle"
+            font-family="'Courier New',ui-monospace,monospace"
+            font-size="19" letter-spacing="1">Full Stack Dev &#8226; AI/ML Engineer &#8226; CS @ ITU Lahore</text>
+      <text x="600" y="212" text-anchor="middle"
+            font-family="'Courier New',ui-monospace,monospace"
+            font-size="13" letter-spacing="2">[ SYSTEM ONLINE &#8212; BUILDING IN THE SPIDER-VERSE ]</text>
+    </g>
+
+    <!-- tear windows -->
+    <clipPath id="c1"><rect x="0" y="92"  width="1200" height="17"/></clipPath>
+    <clipPath id="c2"><rect x="0" y="113" width="1200" height="10"/></clipPath>
+    <clipPath id="c3"><rect x="0" y="126" width="1200" height="15"/></clipPath>
+    <clipPath id="c4"><rect x="0" y="168" width="1200" height="13"/></clipPath>
+    <clipPath id="c5"><rect x="0" y="204" width="1200" height="11"/></clipPath>
+
+    <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="1.2" fill="#000" opacity=".34"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .gR  { color:#ff1e1e; opacity:.8; mix-blend-mode:screen; animation:gR 4s steps(1,end) infinite; }
+    .gC  { color:#00eaff; opacity:.8; mix-blend-mode:screen; animation:gC 4s steps(1,end) infinite; }
+    .core{ animation:core 4s steps(1,end) infinite; }
+
+    .s1 { opacity:0; color:#ffffff; animation:s1 4s steps(1,end) infinite; }
+    .s2 { opacity:0; color:#00eaff; animation:s2 4s steps(1,end) infinite; }
+    .s3 { opacity:0; color:#ff1e1e; animation:s3 4s steps(1,end) infinite; }
+    .s4 { opacity:0; color:#ffffff; animation:s4 4s steps(1,end) infinite; }
+    .s5 { opacity:0; color:#00eaff; animation:s5 4s steps(1,end) infinite; }
+
+    .sweep { animation:sweep 3.4s linear infinite; }
+    .b1 { opacity:0; animation:b1 4s steps(1,end) infinite; }
+    .b2 { opacity:0; animation:b2 4s steps(1,end) infinite; }
+    .b3 { opacity:0; animation:b3 4s steps(1,end) infinite; }
+    .b4 { opacity:0; animation:b4 4s steps(1,end) infinite; }
+    .web1 { animation:webf 3.6s ease-in-out infinite; }
+    .web2 { animation:webf 4.9s ease-in-out infinite; }
+
+    @keyframes gR {
+      0%,16%,100% { transform:translate(-2px,0); }
+      17%  { transform:translate(-15px,2px); }
+      18%  { transform:translate(9px,-2px); }
+      20%  { transform:translate(-2px,0); }
+      43%  { transform:translate(-22px,-3px); }
+      45%  { transform:translate(12px,2px); }
+      47%  { transform:translate(-2px,0); }
+      70%  { transform:translate(-8px,1px); }
+      72%  { transform:translate(-2px,0); }
+      88%  { transform:translate(-26px,3px); }
+      90%  { transform:translate(14px,-3px); }
+      93%  { transform:translate(-2px,0); }
+    }
+    @keyframes gC {
+      0%,16%,100% { transform:translate(2px,0); }
+      17%  { transform:translate(15px,-2px); }
+      18%  { transform:translate(-9px,2px); }
+      20%  { transform:translate(2px,0); }
+      43%  { transform:translate(22px,3px); }
+      45%  { transform:translate(-12px,-2px); }
+      47%  { transform:translate(2px,0); }
+      70%  { transform:translate(9px,-1px); }
+      72%  { transform:translate(2px,0); }
+      88%  { transform:translate(26px,-3px); }
+      90%  { transform:translate(-14px,3px); }
+      93%  { transform:translate(2px,0); }
+    }
+    @keyframes core {
+      0%,16%,100% { opacity:1; transform:translate(0,0); }
+      17% { opacity:.30; transform:translate(4px,0); }
+      19% { opacity:1;   transform:translate(-3px,1px); }
+      20% { opacity:1;   transform:translate(0,0); }
+      43% { opacity:.14; transform:translate(-6px,-1px); }
+      45% { opacity:1;   transform:translate(6px,1px); }
+      47% { opacity:1;   transform:translate(0,0); }
+      70% { opacity:.62; }
+      72% { opacity:1; }
+      88% { opacity:.10; transform:translate(7px,-1px); }
+      90% { opacity:1;   transform:translate(-7px,2px); }
+      92% { opacity:.55; }
+      93% { opacity:1;   transform:translate(0,0); }
+    }
+
+    @keyframes s1 {
+      0%,16%,100% { transform:translateX(0); opacity:0; }
+      17% { transform:translateX(64px);  opacity:1; }
+      19% { transform:translateX(-40px); opacity:1; }
+      20% { transform:translateX(0); opacity:0; }
+      88% { transform:translateX(-78px); opacity:1; }
+      91% { transform:translateX(30px);  opacity:1; }
+      93% { transform:translateX(0); opacity:0; }
+    }
+    @keyframes s2 {
+      0%,43%,100% { transform:translateX(0); opacity:0; }
+      44% { transform:translateX(-92px); opacity:1; }
+      46% { transform:translateX(48px);  opacity:1; }
+      47% { transform:translateX(0); opacity:0; }
+      89% { transform:translateX(56px);  opacity:1; }
+      91% { transform:translateX(0); opacity:0; }
+    }
+    @keyframes s3 {
+      0%,17%,100% { transform:translateX(0); opacity:0; }
+      18% { transform:translateX(-54px); opacity:1; }
+      19% { transform:translateX(0); opacity:0; }
+      43% { transform:translateX(70px);  opacity:1; }
+      46% { transform:translateX(-26px); opacity:1; }
+      47% { transform:translateX(0); opacity:0; }
+      90% { transform:translateX(-62px); opacity:1; }
+      92% { transform:translateX(0); opacity:0; }
+    }
+    @keyframes s4 {
+      0%,69%,100% { transform:translateX(0); opacity:0; }
+      70% { transform:translateX(38px);  opacity:1; }
+      72% { transform:translateX(-22px); opacity:1; }
+      73% { transform:translateX(0); opacity:0; }
+      88% { transform:translateX(-34px); opacity:1; }
+      90% { transform:translateX(0); opacity:0; }
+    }
+    @keyframes s5 {
+      0%,44%,100% { transform:translateX(0); opacity:0; }
+      45% { transform:translateX(-46px); opacity:1; }
+      46% { transform:translateX(0); opacity:0; }
+      91% { transform:translateX(40px);  opacity:1; }
+      92% { transform:translateX(0); opacity:0; }
+    }
+
+    @keyframes sweep {
+      0%   { transform:translateY(-8px); }
+      100% { transform:translateY(286px); }
+    }
+    @keyframes b1 { 0%,16%,21%,100%{opacity:0} 17%,20%{opacity:.9} }
+    @keyframes b2 { 0%,43%,48%,100%{opacity:0} 44%,47%{opacity:.85} }
+    @keyframes b3 { 0%,69%,74%,100%{opacity:0} 70%,73%{opacity:.8} }
+    @keyframes b4 { 0%,88%,94%,100%{opacity:0} 89%,93%{opacity:.9} }
+    @keyframes webf { 0%,100%{opacity:.5} 50%{opacity:.16} }
+
+    @media (prefers-reduced-motion: reduce) {
+      .gR,.gC,.core,.s1,.s2,.s3,.s4,.s5,.sweep,.b1,.b2,.b3,.b4,.web1,.web2 { animation:none; }
+      .s1,.s2,.s3,.s4,.s5,.b1,.b2,.b3,.b4 { opacity:0; }
+      .sweep { opacity:0; }
+    }
+  </style>
+
+  <rect width="1200" height="280" fill="url(#bgGrad)"/>
+  <rect width="1200" height="280" fill="url(#vig)"/>
+
+  <!-- web threads -->
+  <g stroke="#1b1f3b" stroke-width="1.2" fill="none" opacity=".5">
+    <path class="web1" d="M0,280 L300,0"/>
+    <path d="M0,180 L500,0"/>
+    <path class="web2" d="M1200,280 L900,0"/>
+    <path d="M1200,160 L700,0"/>
+    <path d="M0,280 L1200,260"/>
+    <path class="web1" d="M0,40 L1200,60"/>
+  </g>
+
+  <!-- corruption bars -->
+  <g>
+    <rect class="b1" x="80"  y="64"  width="240" height="7" fill="#ff1e1e"/>
+    <rect class="b2" x="860" y="214" width="280" height="7" fill="#00eaff"/>
+    <rect class="b3" x="40"  y="228" width="170" height="6" fill="#00eaff"/>
+    <rect class="b4" x="930" y="48"  width="210" height="6" fill="#ff1e1e"/>
+    <rect class="b2" x="300" y="246" width="120" height="4" fill="#ffffff"/>
+    <rect class="b4" x="520" y="36"  width="150" height="4" fill="#ffffff"/>
+  </g>
+
+  <!-- chromatic ghosts -->
+  <g class="gR"><use href="#wm"/></g>
+  <g class="gC"><use href="#wm"/></g>
+
+  <!-- core layer, real colours -->
+  <g class="core">
+    <g style="color:#ff1e1e">
+      <use href="#spdr" transform="translate(112,138) scale(0.38) translate(-200,-230)"/>
+      <use href="#spdr" transform="translate(1088,138) scale(0.38) translate(-200,-230)"/>
+    </g>
+    <text x="600" y="132" text-anchor="middle" fill="#ffffff"
+          font-family="'Courier New',ui-monospace,monospace" font-weight="bold"
+          font-size="58" letter-spacing="2">HASSAN ALI SHAH</text>
+    <text x="600" y="180" text-anchor="middle" fill="#00eaff"
+          font-family="'Courier New',ui-monospace,monospace"
+          font-size="19" letter-spacing="1">Full Stack Dev &#8226; AI/ML Engineer &#8226; CS @ ITU Lahore</text>
+    <text x="600" y="212" text-anchor="middle" fill="#ff1e1e" opacity=".9"
+          font-family="'Courier New',ui-monospace,monospace"
+          font-size="13" letter-spacing="2">[ SYSTEM ONLINE &#8212; BUILDING IN THE SPIDER-VERSE ]</text>
+  </g>
+
+  <!-- horizontal tears -->
+  <g clip-path="url(#c1)"><g class="s1"><use href="#wm"/></g></g>
+  <g clip-path="url(#c2)"><g class="s2"><use href="#wm"/></g></g>
+  <g clip-path="url(#c3)"><g class="s3"><use href="#wm"/></g></g>
+  <g clip-path="url(#c4)"><g class="s4"><use href="#wm"/></g></g>
+  <g clip-path="url(#c5)"><g class="s5"><use href="#wm"/></g></g>
+
+  <!-- CRT overlay + sweep + edges -->
+  <rect width="1200" height="280" fill="url(#scan)" pointer-events="none"/>
+  <rect class="sweep" x="0" y="0" width="1200" height="3" fill="#00eaff" opacity=".26"/>
+  <rect x="0" y="0"   width="1200" height="4" fill="url(#edgeGrad)"/>
+  <rect x="0" y="276" width="1200" height="4" fill="url(#edgeGrad)"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5ZDBhYmVmNi05Mjc4LTRiZGYtODYzNS0yYzJmYTEyOWM2NzQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJyTp6DDYQ4GcbuuBD1B6l0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozOGIwZWZmYS1mMmM1LTQ5ZjgtYWQ0NC00YTliZTFkMzVjMWJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqMxJDZBMzGK/ce5uvHb65gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMTpTbkOHqWEXylJJpAAmjavfJvaHTVUSRjKuItztMhikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNhUcxVWqcL8feeUXm6v17AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIB28RkkrekQGvE6a2UyFEeqzQs2vyiX8EGI02vpeeoZEZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS8hZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjlkMGFiZWY2LTkyNzgtNGJkZi04NjM1LTJjMmZhMTI5YzY3NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZjNGVkMmE5LTBjODUtNGZlYy04NjgxLWZjZTQ3OTUwYmNiNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAxOlNuQ4epYRfKUkmkACaNq98m9odNVRJGMq4i3O0yGKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggAtLU1Qn5JfwPPviR6sA9Pn/QSBPSS8p2AHYIEU7Cyx+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggJgeDompXu8Kzai69ulZCPJzTMVM6Rs3IlhgOOYVfaxB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJhRNClMQIFA8QjUEAUMgxsNigFOQWBwb2Uncne0ZsgRbgX0MPrQFVEiF56gxrHQZONEq2X4at1T2qrI6RTlzhw=</c2pa:manifest></metadata></svg>
